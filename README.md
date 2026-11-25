@@ -11,7 +11,7 @@ Projeto Unimar - ADS
 ## Como rodar
 
 1.  Clone o repositório e entre na pasta:
-    git clone https://github.com/SEU-USUARIO/sementedobem.git
+    git clone https://github.com/israelpalazini/sementedobem.git
     cd sementedobem
 2.  Instale as dependências:
     vp install
