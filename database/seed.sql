@@ -32,7 +32,6 @@ INSERT INTO semente (id_semente, id_especie, nome, unidade) VALUES
   (4, 2, 'Morango',                'grama'),
   (5, 2, 'Manga Palmer',           'unidade'),
   (6, 3, 'Girassol',               'grama'),
-  (7, 3, 'Marigold (Cravo-de-defunto)', 'grama'),
   (8, 4, 'Manjericão',             'grama');
 
 -- ==================== DOADORES ====================
@@ -53,7 +52,6 @@ INSERT INTO doacao_semente (id_doacao, id_semente, quantidade) VALUES
   (1, 1, 500),
   (1, 2, 300),
   (2, 6, 100),
-  (2, 7, 150),
   (3, 4, 800),
   (3, 5, 20),
   (3, 8, 250),
