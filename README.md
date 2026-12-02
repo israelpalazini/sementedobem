@@ -6,7 +6,7 @@ Sistema de gestão para a ONG SementeDoBem. Projeto Integrador Extensionista II 
 
 - Git
 - Node.js
-- XAMPP (Apache + MySQL/MariaDB)
+- XAMPP (Apache + MySQL)
 - Vite+ (comando `vp`): https://viteplus.dev
 
 ## Como rodar
